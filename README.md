@@ -30,7 +30,7 @@ The saved results come from Python 3.13.9. The exact package versions for that r
 Use Python 3.12 or 3.13. From the repository root, create an environment with `python -m venv .venv`. Activate it with `.venv\Scripts\Activate.ps1` in Windows PowerShell or `source .venv/bin/activate` on macOS/Linux.
 
 1. Install dependencies with `python -m pip install -r requirements.txt`.
-2. Put the original file at `data/Flight_Booking.csv`.
+2. Put the original file at `Flight_Booking.csv`.
 3. Run `python -m jupyter lab flight_fare_prediction.ipynb` and select **Restart Kernel and Run All Cells**.
 
 In Colab, upload the notebook and CSV to the session. The notebook searches the working directory and its data subfolder.
